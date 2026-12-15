@@ -135,7 +135,7 @@ The application will open in your browser.
 
 ## 📸 Application Screenshots
 
-## 📸 Application Screenshots
+
 
 ### 1. Overview Dashboard
 
