@@ -1,0 +1,29 @@
+# Oversized BMTC GTFS files
+Dataset/bmtc_gtfs/fare_rules.txt
+Dataset/bmtc_gtfs/stop_times.txt
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Live data and generated ML datasets
+Dataset/live_data/*.csv
+
+# Large model
+models/random_forest.pkl
+# Unrelated dataset
+Dataset/segment_level_data.csv

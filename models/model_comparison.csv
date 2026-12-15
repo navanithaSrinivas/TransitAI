@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+Baseline,15.298,20.027,-0.093
+Decision Tree,16.188,20.65,-0.162
+Random Forest,15.836,20.153,-0.107
