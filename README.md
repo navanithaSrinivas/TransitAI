@@ -135,8 +135,41 @@ The application will open in your browser.
 
 ## 📸 Application Screenshots
 
-Screenshots of the application and model evaluation are available in the [`screenshots`](screenshots/) folder.
+## 📸 Application Screenshots
 
+### 1. Overview Dashboard
+
+![TransitAI Overview](screenshots/overview.png)
+
+### 2. BMTC Dataset Analysis
+
+![BMTC Dataset Analysis](screenshots/dataset_analysis.png)
+
+### 3. BMTC Route Explorer
+
+![BMTC Route Explorer](screenshots/route_explorer.png)
+
+### 4. Live BMTC Tracking
+
+![Live BMTC Tracking](screenshots/live_tracking.png)
+
+### 5. Delay Prediction
+
+![Delay Prediction](screenshots/delay_prediction.png)
+
+## 📊 Machine Learning Model Analysis
+
+### Actual vs Predicted Values
+
+![Actual vs Predicted](screenshots/actual_vs_predicted.png)
+
+### Model Comparison
+
+![Model Comparison](screenshots/model_comparison.png)
+
+### Feature Importance
+
+![Feature Importance](screenshots/feature_importance.png)
 ### Model Evaluation
 
 **Actual vs Predicted Values**
