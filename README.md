@@ -170,19 +170,6 @@ The application will open in your browser.
 ### Feature Importance
 
 ![Feature Importance](screenshots/feature_importance.png)
-### Model Evaluation
-
-**Actual vs Predicted Values**
-
-![Actual vs Predicted](screenshots/actual_vs_predicted.png)
-
-**Model Comparison**
-
-![Model Comparison](screenshots/model_comparison.png)
-
-**Feature Importance**
-
-![Feature Importance](screenshots/feature_importance.png)
 
 ## 📊 Data Sources
 
